@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/*
+ * Sai Agencies brand palette — sampled pixel-exact from the original logo
+ * artwork (Logo-1-01.png from the existing website):
+ *   Red   #EC3524  eagle head and wing
+ *   Blue  #0068A5  inner feather
+ *   Navy  #004978  "Sai Agencies" wordmark
+ *   Cyan  #00AEEF  outer feather
+ * Darker or lighter steps are shades and tints of these four only, used where
+ * text needs WCAG AA contrast (for example white text on red buttons).
+ */
+@theme {
+  --color-brand-red: #ec3524;
+  --color-brand-red-600: #cf2a1a;
+  --color-brand-red-50: #fdeceb;
+
+  --color-brand-blue: #0068a5;
+  --color-brand-blue-700: #00568a;
+  --color-brand-blue-50: #e6f0f6;
+
+  --color-brand-navy: #004978;
+  --color-brand-navy-800: #003a60;
+  --color-brand-navy-900: #002c49;
+  --color-brand-navy-950: #001d31;
+
+  --color-brand-cyan: #00aeef;
+  --color-brand-cyan-50: #e6f7fd;
+
+  --color-ink: #0f2233;
+  --color-muted: #51657a;
+  --color-surface: #f4f7fa;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, sans-serif;
+  --font-modern: var(--font-sora), ui-sans-serif, sans-serif;
+  --font-modern-body: var(--font-dm-sans), ui-sans-serif, sans-serif;
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-spin-slow: spin 18s linear infinite;
+  --animate-ping-slow: ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  color: var(--color-ink);
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-brand-blue);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-cyan);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Version 2: subtle blueprint grid used behind the hero */
+.bg-grid-brand {
+  background-image:
+    linear-gradient(to right, rgb(0 104 165 / 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(0 104 165 / 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+}

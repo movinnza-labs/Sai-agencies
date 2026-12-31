@@ -1,0 +1,1112 @@
+{
+  "home": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "description": "Sai Agencies is a personnel agency in Maharashtra, offering verified blue-collar workers and white-collar staff in Jalna and all around the state.",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "image": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 19.820444,
+        "longitude": 75.876389
+      },
+      "areaServed": [
+        "Jalna",
+        "Maharashtra"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://saiagencies.in/#website",
+      "url": "https://saiagencies.in/",
+      "name": "Sai Agencies",
+      "publisher": {
+        "@id": "https://saiagencies.in/#organization"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/#webpage",
+      "url": "https://saiagencies.in/",
+      "name": "Manpower Agency in Jalna, Maharashtra: Skilled Workers for Your Factory, Site or Office",
+      "about": {
+        "@id": "https://saiagencies.in/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://saiagencies.in/#website"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/#service",
+      "name": "Manpower Agency in Jalna, Maharashtra",
+      "serviceType": "Manpower Agency",
+      "description": "Sai Agencies is a personnel agency in Maharashtra, offering verified blue-collar workers and white-collar staff in Jalna and all around the state.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "Jalna",
+        "Maharashtra"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Staffing Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Permanent Staffing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Interim Staffing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contract to Hire"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Bulk Hiring"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "manpower": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "Jalna",
+        "Maharashtra",
+        "India"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/manpower-supply-agency/#webpage",
+      "url": "https://saiagencies.in/manpower-supply-agency/",
+      "name": "Manpower Supply Company in Jalna – Skilled & Unskilled Workers for Your Business",
+      "about": {
+        "@id": "https://saiagencies.in/manpower-supply-agency/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://saiagencies.in/manpower-supply-agency/#breadcrumb"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://saiagencies.in/manpower-supply-agency/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saiagencies.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Manpower Supply Company in Jalna",
+          "item": "https://saiagencies.in/manpower-supply-agency/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/manpower-supply-agency/#service",
+      "name": "Manpower Supply Company in Jalna",
+      "serviceType": "Manpower Supply",
+      "description": "We are a Manpower Supply Agency in India. We provide skilled and unskilled contract workers. We service manufacturers, construction companies, and small-scale industries in Jalna and Maharashtra.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "Jalna",
+        "Maharashtra",
+        "India"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Staffing Models",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contract Staffing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Temporary Personnel Supply"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Permanent Placement"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Manpower Outsourcing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Blue Collar Employment"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White Collar Recruitment"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "labour": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "Jalna",
+        "Maharashtra",
+        "India"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/labour-supply-services/#webpage",
+      "url": "https://saiagencies.in/labour-supply-services/",
+      "name": "Licensed Labour Supply Contractor in Jalna, Maharashtra: Skilled, Semi-Skilled and Unskilled Manpower",
+      "about": {
+        "@id": "https://saiagencies.in/labour-supply-services/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://saiagencies.in/labour-supply-services/#breadcrumb"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://saiagencies.in/labour-supply-services/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saiagencies.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Labour Supply Contractor in Jalna, Maharashtra",
+          "item": "https://saiagencies.in/labour-supply-services/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/labour-supply-services/#service",
+      "name": "Labour Supply Contractor in Jalna, Maharashtra",
+      "serviceType": "Labour Supply",
+      "description": "We provide vetted contract labour for factories, industries and construction sites in Jalna and across India.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "Jalna",
+        "Maharashtra",
+        "India"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Labour Supply Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Unskilled Labour Supply"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Semi-Skilled Labour Supply"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Skilled Labour Supply"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "government": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "India",
+        "Maharashtra",
+        "Jalna"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/government-manpower-supply/#webpage",
+      "url": "https://saiagencies.in/government-manpower-supply/",
+      "name": "Manpower Supply for Government Departments in India: Compliant, Contract-Ready Staffing",
+      "about": {
+        "@id": "https://saiagencies.in/government-manpower-supply/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://saiagencies.in/government-manpower-supply/#breadcrumb"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://saiagencies.in/government-manpower-supply/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saiagencies.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Manpower Supply for Government Departments in India",
+          "item": "https://saiagencies.in/government-manpower-supply/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/government-manpower-supply/#service",
+      "name": "Manpower Supply for Government Departments in India",
+      "serviceType": "Government Manpower Supply",
+      "description": "Sai Agencies provides trained contract professionals to national and state government bodies. We provide manpower across India to government departments in the form of data entry operators, security guards and cleaning workers.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "India",
+        "Maharashtra",
+        "Jalna"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Government Manpower Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Entry Operators"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Security Guards"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cleaning Workers"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "General Support Staff"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mumbai": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "Mumbai",
+        "Jalna",
+        "India"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/manpower-consultancy-mumbai/#webpage",
+      "url": "https://saiagencies.in/manpower-consultancy-mumbai/",
+      "name": "Manpower Consultancy in Mumbai: Trained Staff, Legal Compliance, Fast Deployment",
+      "about": {
+        "@id": "https://saiagencies.in/manpower-consultancy-mumbai/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://saiagencies.in/manpower-consultancy-mumbai/#breadcrumb"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://saiagencies.in/manpower-consultancy-mumbai/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saiagencies.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Manpower Consultancy in Mumbai",
+          "item": "https://saiagencies.in/manpower-consultancy-mumbai/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/manpower-consultancy-mumbai/#service",
+      "name": "Manpower Consultancy in Mumbai",
+      "serviceType": "Manpower Consultancy",
+      "description": "Sai Agencies offers reliable staff recruitment and manpower supply services to businesses in Mumbai and Jalna. Our team provides skilled and unskilled workers for contract, temporary and permanent roles, so that you can focus on running and growing your business while we take care of your staffing needs.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "Mumbai",
+        "Jalna",
+        "India"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Staff Recruitment & Manpower Supply Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contract Staffing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Temporary Manpower Supply"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Permanent Recruitment"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Bulk Hiring"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Workforce Planning Support"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "pune": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "Pune",
+        "Jalna",
+        "Pimpri-Chinchwad",
+        "Hinjewadi",
+        "Maharashtra",
+        "India"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/manpower-consultancy-pune/#webpage",
+      "url": "https://saiagencies.in/manpower-consultancy-pune/",
+      "name": "Manpower Consultancy in Pune That Fills Roles, Not Just Inboxes",
+      "about": {
+        "@id": "https://saiagencies.in/manpower-consultancy-pune/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://saiagencies.in/manpower-consultancy-pune/#breadcrumb"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://saiagencies.in/manpower-consultancy-pune/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saiagencies.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Manpower Consultancy in Pune",
+          "item": "https://saiagencies.in/manpower-consultancy-pune/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/manpower-consultancy-pune/#service",
+      "name": "Manpower Consultancy in Pune",
+      "serviceType": "Manpower Consultancy",
+      "description": "Sai Agencies connects employers in Pune and Jalna with pre-screened, ready-to-work employees. We cater to permanent recruiting, contract staffing and bulk hiring across India.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "Pune",
+        "Jalna",
+        "Pimpri-Chinchwad",
+        "Hinjewadi",
+        "India"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Recruitment & Staffing Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Permanent Placement"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Temporary Staffing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contract Hiring"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Bulk Recruitment"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Executive Search"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Campus Recruitment"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "jobSeekers": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "Jalna",
+        "Maharashtra",
+        "India"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/job-seekers/#webpage",
+      "url": "https://saiagencies.in/job-seekers/",
+      "name": "Job Consultancy in Jalna, India: Get Placed, Not Just Listed",
+      "about": {
+        "@id": "https://saiagencies.in/job-seekers/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://saiagencies.in/job-seekers/#breadcrumb"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://saiagencies.in/job-seekers/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saiagencies.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Job Seekers",
+          "item": "https://saiagencies.in/job-seekers/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/job-seekers/#service",
+      "name": "Job Consultancy in Jalna, India",
+      "serviceType": "Job Consultancy",
+      "description": "Sai Agencies is a job agency in Jalna, Maharashtra for freshers and job seekers. We help you identify the right vacancies, prepare for interviews and get guidance through the hiring process.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "Jalna",
+        "Maharashtra",
+        "India"
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Job seekers"
+      }
+    }
+  ],
+  "register": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "Jalna",
+        "India"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/job-seekers/register/#webpage",
+      "url": "https://saiagencies.in/job-seekers/register/",
+      "name": "Job Registration in India: Register Once and Get Matched to Verified Employers",
+      "about": {
+        "@id": "https://saiagencies.in/job-seekers/register/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://saiagencies.in/job-seekers/register/#breadcrumb"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://saiagencies.in/job-seekers/register/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saiagencies.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Job Seekers",
+          "item": "https://saiagencies.in/job-seekers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Register",
+          "item": "https://saiagencies.in/job-seekers/register/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/job-seekers/register/#service",
+      "name": "Job Registration in India",
+      "serviceType": "Job Registration and Placement Assistance",
+      "description": "Sai Agencies is an employment agency in Jalna, Maharashtra. It helps freshers and experienced people find suitable work.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "Jalna",
+        "India"
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Job seekers"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "Jalna",
+        "Marathwada",
+        "Maharashtra"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/jobs/#webpage",
+      "url": "https://saiagencies.in/jobs/",
+      "name": "Jobs in Jalna Maharashtra: Verified Local Vacancies and Clear Monthly Pay",
+      "about": {
+        "@id": "https://saiagencies.in/jobs/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://saiagencies.in/jobs/#breadcrumb"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://saiagencies.in/jobs/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saiagencies.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Jobs in Jalna, Maharashtra",
+          "item": "https://saiagencies.in/jobs/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/jobs/#service",
+      "name": "Jobs in Jalna, Maharashtra",
+      "serviceType": "Job Placement Assistance",
+      "description": "We help you find factory, helper and labour jobs with companies in the Jalna MIDC industrial area.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "Jalna",
+        "Marathwada"
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Job seekers"
+      }
+    }
+  ],
+  "jobContact": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "Organization",
+        "EmploymentAgency"
+      ],
+      "@id": "https://saiagencies.in/#organization",
+      "name": "Sai Agencies",
+      "url": "https://saiagencies.in/",
+      "logo": "https://saiagencies.in/wp-content/uploads/2023/06/Sai-Agency-Logo_Horizontal-113x250-01.png",
+      "telephone": "+91-9356486653",
+      "email": "saiagencies.hr11@gmail.com",
+      "foundingDate": "2009",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 2, First Floor, Suparkar Complex, Above Bank of India, Ambad Road",
+        "addressLocality": "Jalna",
+        "postalCode": "431203",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "Aurangabad",
+        "Chhatrapati Sambhajinagar",
+        "Jalna",
+        "Maharashtra"
+      ],
+      "openingHours": "Mo-Sa 10:00-17:00",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100094502833496",
+        "https://www.youtube.com/@SaiagenciesJalna"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://saiagencies.in/job-seekers/contact/#webpage",
+      "url": "https://saiagencies.in/job-seekers/contact/",
+      "name": "Job Consultancy in Aurangabad That Connects You With Real Employers",
+      "about": {
+        "@id": "https://saiagencies.in/job-seekers/contact/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://saiagencies.in/job-seekers/contact/#breadcrumb"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://saiagencies.in/job-seekers/contact/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saiagencies.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Job Seekers",
+          "item": "https://saiagencies.in/job-seekers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Job Consultancy in Aurangabad",
+          "item": "https://saiagencies.in/job-seekers/contact/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://saiagencies.in/job-seekers/contact/#service",
+      "name": "Job Consultancy in Aurangabad",
+      "serviceType": "Job Consultancy",
+      "description": "Sai Agencies helps job seekers and young graduates in Aurangabad, now Chhatrapati Sambhajinagar, and Jalna find suitable employment.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://saiagencies.in/#organization",
+        "name": "Sai Agencies",
+        "url": "https://saiagencies.in/"
+      },
+      "areaServed": [
+        "Aurangabad",
+        "Chhatrapati Sambhajinagar",
+        "Jalna",
+        "Maharashtra"
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Job seekers"
+      }
+    }
+  ]
+}
